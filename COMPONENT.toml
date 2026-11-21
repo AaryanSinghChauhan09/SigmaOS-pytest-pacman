@@ -1,16 +1,16 @@
 [component]
 name = "SigmaOS-pytest-pacman"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "SigmaOS pytest-pacman component (Arch Linux inspired)"
-upstream = []
+upstream = ["https://github.com/archlinux/pytest-pacman"]
 
 [contract]
-provides = ["component"]
+provides = ["pacman-fixture", "localdb-gen", "syncdb-gen"]
 depends_on = []
 
 [maturity]
 status = "Implemented"
-test_evidence = "Compiles and passes AAA unit tests"
+test_evidence = "cargo test: 7 tests pass (localdb/syncdb generation, desc/pkginfo render)"
 next_milestone = "Hardware and runtime integration"
