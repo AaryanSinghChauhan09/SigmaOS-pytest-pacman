@@ -1,6 +1,6 @@
 # SigmaOS-pytest-pacman
 
-SigmaOS pytest-pacman component (Arch Linux inspired)
+SigmaOS pytest-pacman component (SigmaOS inspired)
 
 - **Category:** Package Management
 - **Engine:** package_manager

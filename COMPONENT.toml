@@ -3,7 +3,7 @@ name = "SigmaOS-pytest-pacman"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS pytest-pacman component (Arch Linux inspired)"
+description = "SigmaOS pytest-pacman component (SigmaOS inspired)"
 upstream = ["https://github.com/archlinux/pytest-pacman"]
 
 [contract]

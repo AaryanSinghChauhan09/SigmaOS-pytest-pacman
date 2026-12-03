@@ -7,7 +7,7 @@ fn test_fixture_creates_localdb() {
     let (fx, _dir) = PacmanFixture::in_tempdir().unwrap();
     let pkg = TestPackage::from_json(r#"{
         "pkgname": "filesystem", "pkgbase": "filesystem", "pkgver": "1-1",
-        "pkgdesc": "filesystem", "url": "https://archlinux.org",
+        "pkgdesc": "filesystem", "url": "https://mirror.sigmaos.org",
         "builddate": 1599085821, "packager": "Test <t@a>", "arch": "x86_64",
         "license": "GPL", "depend": ["iana-etc", "vi"]
     }"#).unwrap();

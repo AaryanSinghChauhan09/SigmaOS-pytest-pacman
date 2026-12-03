@@ -230,9 +230,9 @@ mod tests {
             "pkgbase": "filesystem",
             "pkgver": "1-1",
             "pkgdesc": "filesystem",
-            "url": "https://archlinux.org",
+            "url": "https://mirror.sigmaos.org",
             "builddate": 1599085821,
-            "packager": "Test <test@archlinux.org>",
+            "packager": "Test <test@mirror.sigmaos.org>",
             "arch": "x86_64",
             "license": "GPL",
             "depend": ["iana-etc", "vi"]
