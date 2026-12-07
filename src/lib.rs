@@ -17,4 +17,4 @@ pub mod pkg;
 
 pub use error::PytestPacmanError;
 pub use fixture::{PacmanFixture, SyncDbSpec};
-pub use pkg::{TestPackage, render_desc, render_files, render_pkginfo};
+pub use pkg::{render_desc, render_files, render_pkginfo, TestPackage};

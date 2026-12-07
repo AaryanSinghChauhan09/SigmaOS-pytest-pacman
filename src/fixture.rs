@@ -2,7 +2,7 @@
 
 use std::path::{Path, PathBuf};
 
-use crate::pkg::{ALPM_DB_VERSION, TestPackage, render_desc, render_files, render_pkginfo};
+use crate::pkg::{render_desc, render_files, render_pkginfo, TestPackage, ALPM_DB_VERSION};
 use crate::PytestPacmanError;
 
 /// A sync database spec (dbname → packages).
@@ -75,7 +75,9 @@ impl PacmanFixture {
                 .append_data(&mut header, format!("{dir_name}/desc"), desc.as_bytes())
                 .map_err(|e| PytestPacmanError::Tar(e.to_string()))?;
         }
-        builder.finish().map_err(|e| PytestPacmanError::Tar(e.to_string()))?;
+        builder
+            .finish()
+            .map_err(|e| PytestPacmanError::Tar(e.to_string()))?;
         Ok(db_path)
     }
 

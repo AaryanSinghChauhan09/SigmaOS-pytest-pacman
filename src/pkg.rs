@@ -120,7 +120,11 @@ impl TestPackage {
 
     /// Localdb directory name: `<pkgname>-<full_version>-<arch>`.
     pub fn db_dir_name(&self) -> String {
-        let arch = if self.arch.is_empty() { "x86_64" } else { &self.arch };
+        let arch = if self.arch.is_empty() {
+            "x86_64"
+        } else {
+            &self.arch
+        };
         format!("{}-{}-{}", self.pkgname, self.full_version(), arch)
     }
 }
@@ -157,7 +161,14 @@ pub fn render_desc(pkg: &TestPackage) -> String {
     field("URL", &one(&pkg.url));
     field("BUILDDATE", &[pkg.builddate.to_string()]);
     field("PACKAGER", &one(&pkg.packager));
-    field("ARCH", &one(if pkg.arch.is_empty() { "x86_64" } else { &pkg.arch }));
+    field(
+        "ARCH",
+        &one(if pkg.arch.is_empty() {
+            "x86_64"
+        } else {
+            &pkg.arch
+        }),
+    );
     field("SIZE", &[pkg.size.to_string()]);
     field("ISIZE", &[pkg.isize.to_string()]);
     field("LICENSE", &pkg.license);
@@ -199,18 +210,43 @@ pub fn render_pkginfo(pkg: &TestPackage) -> String {
         }
     };
     let one = |v: &str| -> Vec<String> {
-        if v.is_empty() { vec![] } else { vec![v.to_string()] }
+        if v.is_empty() {
+            vec![]
+        } else {
+            vec![v.to_string()]
+        }
     };
     emit("pkgname", &one(&pkg.pkgname));
-    emit("pkgbase", &one(if pkg.pkgbase.is_empty() { &pkg.pkgname } else { &pkg.pkgbase }));
+    emit(
+        "pkgbase",
+        &one(if pkg.pkgbase.is_empty() {
+            &pkg.pkgname
+        } else {
+            &pkg.pkgbase
+        }),
+    );
     emit("pkgver", &one(&pkg.pkgver));
-    emit("pkgrel", &one(if pkg.pkgrel.is_empty() { "1" } else { &pkg.pkgrel }));
+    emit(
+        "pkgrel",
+        &one(if pkg.pkgrel.is_empty() {
+            "1"
+        } else {
+            &pkg.pkgrel
+        }),
+    );
     emit("pkgdesc", &one(&pkg.pkgdesc));
     emit("url", &one(&pkg.url));
     emit("builddate", &[pkg.builddate.to_string()]);
     emit("packager", &one(&pkg.packager));
     emit("size", &[pkg.size.to_string()]);
-    emit("arch", &one(if pkg.arch.is_empty() { "x86_64" } else { &pkg.arch }));
+    emit(
+        "arch",
+        &one(if pkg.arch.is_empty() {
+            "x86_64"
+        } else {
+            &pkg.arch
+        }),
+    );
     emit("license", &pkg.license);
     emit("depend", &pkg.depend);
     emit("optdepend", &pkg.optdepend);
