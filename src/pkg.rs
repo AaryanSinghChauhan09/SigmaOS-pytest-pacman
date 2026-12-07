@@ -43,6 +43,7 @@ pub struct TestPackage {
     /// Size fields.
     #[serde(default)]
     pub size: i64,
+    /// Installed size.
     #[serde(default)]
     pub isize: i64,
     /// License list.
@@ -51,18 +52,25 @@ pub struct TestPackage {
     /// Dependency lists.
     #[serde(default, deserialize_with = "de_list")]
     pub depend: Vec<String>,
+    /// Optional dependencies.
     #[serde(default, deserialize_with = "de_list")]
     pub optdepend: Vec<String>,
+    /// Build dependencies.
     #[serde(default, deserialize_with = "de_list")]
     pub makedepend: Vec<String>,
+    /// Check dependencies.
     #[serde(default, deserialize_with = "de_list")]
     pub checkdepend: Vec<String>,
+    /// Conflicting packages.
     #[serde(default, deserialize_with = "de_list")]
     pub conflict: Vec<String>,
+    /// Provided virtual packages.
     #[serde(default, deserialize_with = "de_list")]
     pub provides: Vec<String>,
+    /// Replaced packages.
     #[serde(default, deserialize_with = "de_list")]
     pub replaces: Vec<String>,
+    /// Package groups.
     #[serde(default, deserialize_with = "de_list")]
     pub group: Vec<String>,
     /// Backup file list.
