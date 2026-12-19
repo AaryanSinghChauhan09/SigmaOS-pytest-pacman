@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pytest-pacman-maintenance
-description: Maintain SigmaOS-pytest-pacman (system): SigmaOS pytest-pacman component (SigmaOS inspired)
+description: "Maintain SigmaOS-pytest-pacman (system): SigmaOS pytest-pacman component (SigmaOS inspired)"
 ---
 
 # SigmaOS-pytest-pacman Maintenance & Parity Skill
