@@ -1,6 +1,6 @@
 # SigmaOS-pytest-pacman
 
-SigmaOS pytest-pacman component (SigmaOS inspired)
+Error types for the pytest-pacman component.
 
 ## Overview
 
