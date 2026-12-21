@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-pytest-pacman
-- **Description:** Error types for the pytest-pacman component
+- **Description:** Rust implementation of `archlinux/pytest-pacman`: a fixture library that
 - **Implementation:** Rust — 5 source file(s), ~522 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: sync skills/ mirror + STATUS.md status fields from registry (2026-12-21)
+- **Working tree:** 2 uncommitted change(s)
 
 ## Connection status
 

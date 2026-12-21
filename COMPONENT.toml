@@ -3,7 +3,7 @@ name = "SigmaOS-pytest-pacman"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Error types for the pytest-pacman component"
+description = "Rust implementation of `archlinux/pytest-pacman`: a fixture library that"
 upstream = ["https://github.com/archlinux/pytest-pacman"]
 
 [contract]

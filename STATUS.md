@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS pytest-pacman component (SigmaOS inspired)
+- **Description:** Rust implementation of `archlinux/pytest-pacman`: a fixture library that
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-pytest-pacman` · Version `0.1.0` · Kind `package_manager` · Category `Package Management`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
