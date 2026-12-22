@@ -1,6 +1,6 @@
 # SigmaOS-pytest-pacman
 
-- **Description:** Error types for the pytest-pacman component
+- **Description:** pytest-pacman port — fixture library generating pacman localdb/syncdb trees from package specs
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 4 source file(s), ~452 non-empty LOC
 - **Tests:** `tests/` present

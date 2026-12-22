@@ -4,7 +4,7 @@ Error types for the pytest-pacman component.
 
 ## Overview
 
-`SigmaOS-pytest-pacman` — Rust implementation of `archlinux/pytest-pacman`: a fixture library that. It follows the fleet-wide
+`SigmaOS-pytest-pacman` — pytest-pacman port — fixture library generating pacman localdb/syncdb trees from package specs. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

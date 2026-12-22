@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-pytest-pacman
-- **Description:** Rust implementation of `archlinux/pytest-pacman`: a fixture library that
+- **Description:** pytest-pacman port — fixture library generating pacman localdb/syncdb trees from package specs
 - **Implementation:** Rust — 5 source file(s), ~522 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2

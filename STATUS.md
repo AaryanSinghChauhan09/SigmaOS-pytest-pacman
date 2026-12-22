@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Rust implementation of `archlinux/pytest-pacman`: a fixture library that
+- **Description:** pytest-pacman port — fixture library generating pacman localdb/syncdb trees from package specs
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-pytest-pacman` · Version `0.1.0` · Kind `package_manager` · Category `Package Management`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

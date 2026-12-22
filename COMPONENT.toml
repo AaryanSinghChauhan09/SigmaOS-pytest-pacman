@@ -3,7 +3,7 @@ name = "SigmaOS-pytest-pacman"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Rust implementation of `archlinux/pytest-pacman`: a fixture library that"
+description = "pytest-pacman port — fixture library generating pacman localdb/syncdb trees from package specs"
 upstream = ["https://github.com/archlinux/pytest-pacman"]
 
 [contract]
