@@ -4,7 +4,7 @@ SigmaOS pytest-pacman component (SigmaOS inspired)
 
 ## Component contract
 
-- **Provides:** pacman-fixture, localdb-gen, syncdb-gen
+- **Provides:** `pacman-fixture`, `localdb-gen`, `syncdb-gen`
 - **Maturity:** Implemented
 - **Language:** rust
 
